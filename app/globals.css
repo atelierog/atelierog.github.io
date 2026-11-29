@@ -199,3 +199,42 @@ button,a,summary{-webkit-tap-highlight-color:transparent}
 @keyframes og-orbit-one{from{transform:translate(-50%,-50%) rotate(36deg)}to{transform:translate(-50%,-50%) rotate(396deg)}}
 @keyframes og-orbit-two{from{transform:translate(-50%,-50%) rotate(-38deg)}to{transform:translate(-50%,-50%) rotate(-398deg)}}
 @media(prefers-reduced-motion:reduce){.stage-art:before,.stage-art:after,.stage-halo,.stage-plane,.stage-column,.column-right,.stage-arc,.stage-glass,.stage-core,.stage-orbit,.orbit-two{animation:none!important}}
+
+
+/* Customer-ready accessibility and mobile refinements */
+.skip-link{
+  position:fixed;
+  top:12px;
+  left:12px;
+  z-index:1000;
+  padding:12px 16px;
+  background:#20272d;
+  color:#f4f6f7;
+  border:2px solid #c8a45a;
+  transform:translateY(-160%);
+  transition:transform .18s ease;
+}
+.skip-link:focus{transform:translateY(0)}
+:where(a,button,summary,input,textarea,select):focus-visible{
+  outline:2px solid #b58c3b;
+  outline-offset:4px;
+}
+.mobile-menu summary{cursor:pointer}
+.mobile-menu nav a:focus-visible{background:#dce2e6}
+@media(max-width:760px){
+  .section-label{font-size:9px}
+  .hero-proof{font-size:8px}
+}
+@media(max-width:420px){
+  .eyebrow{font-size:8px;letter-spacing:.1em}
+  .hero-index{font-size:7px}
+  .contact-top{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
