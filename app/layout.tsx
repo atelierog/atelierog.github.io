@@ -1,25 +1,78 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://atelierog.co.in"),
-  title: "Atelier OG | Technology That Moves Business Forward",
-  description: "Atelier OG is an independent technology studio helping businesses improve design, data, digital experiences and everyday operations through practical technology.",
+  applicationName: "Atelier OG",
+  title: {
+    default: "Atelier OG | Independent Digital & Technology Studio",
+    template: "%s | Atelier OG",
+  },
+  description:
+    "Atelier OG is an independent technology studio in Jamshedpur, India, bringing together thoughtful design, Excel and data support, digital products and practical business automation.",
+  keywords: [
+    "Atelier OG",
+    "digital studio India",
+    "business technology",
+    "digital products",
+    "Excel and data services",
+    "business automation",
+    "Jamshedpur",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Atelier OG | Technology That Moves Business Forward",
-    description: "Thoughtful digital experiences, practical business tools and automation built around real business needs.",
+    title: "Atelier OG | Independent Digital & Technology Studio",
+    description:
+      "Thoughtful design and practical technology for businesses. Explore Atelier OG services and digital products.",
     url: "https://atelierog.co.in",
     siteName: "Atelier OG",
+    locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Atelier OG — Thoughtful design. Practical technology.",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Atelier OG | Technology That Moves Business Forward",
-    description: "Design, digital tools, data and business automation.",
+    title: "Atelier OG | Independent Digital & Technology Studio",
+    description:
+      "Thoughtful design, practical digital products and business technology from Jamshedpur, India.",
+    images: ["/opengraph-image"],
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#e9ecef" },
+    { media: "(prefers-color-scheme: dark)", color: "#171c21" },
+  ],
+  colorScheme: "light",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en-IN">
+      <body>{children}</body>
+    </html>
+  );
 }
