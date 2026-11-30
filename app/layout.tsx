@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Atelier OG | Independent Digital & Technology Studio",
     description:
-      "Thoughtful design and practical technology for businesses. Explore Atelier OG services and digital products.",
+      "Creative design, Excel master files, smart forms, websites and AI-powered Google Review services for businesses.",
     url: "https://atelierog.co.in",
     siteName: "Atelier OG",
     locale: "en_IN",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Atelier OG | Independent Digital & Technology Studio",
     description:
-      "Thoughtful design, practical digital products and business technology from Jamshedpur, India.",
+      "Creative design, Excel and data systems, smart forms, websites and AI-powered review workflows from Jamshedpur, India.",
     images: ["/opengraph-image"],
   },
   robots: {
