@@ -12,7 +12,8 @@ export default function BusinessCardClient() {
   }
   return <main className="bc-page">
     <article className="bc-card">
-      <div className="bc-brand"><img src="/Business-Card/aog-logo.jpg?v=2" alt="Atelier OG official logo" /></div>
+      <link rel="preload" as="image" href="/Business-Card/aog-logo.jpg?v=2" fetchPriority="high" />
+      <div className="bc-brand"><img src="/Business-Card/aog-logo.jpg?v=2" alt="Atelier OG official logo" fetchPriority="high" loading="eager" decoding="sync" width="300" height="190" /></div>
       <div className="bc-rule"/>
       <p className="bc-kicker">DIGITAL BUSINESS CARD</p>
       <h1>Rahul Kumar</h1>
@@ -34,7 +35,7 @@ export default function BusinessCardClient() {
   <style jsx>{`
     .bc-page{min-height:100svh;display:grid;place-items:center;padding:24px 14px;background:radial-gradient(ellipse at 50% 0%,#343a42 0%,#171a1f 42%,#08090b 100%);color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
     .bc-card{width:min(100%,430px);padding:30px 28px 22px;text-align:center;border:1px solid #68717b;border-radius:13px;background:linear-gradient(155deg,#20242a 0%,#111419 52%,#090b0e 100%);box-shadow:0 24px 75px #0009}
-    .bc-brand{width:100%;max-width:300px;min-height:150px;margin:0 auto 20px;display:grid;place-items:center;overflow:hidden;border:1px solid #59616b;border-radius:8px;background:#08090b}.bc-brand img{display:block;width:100%;max-height:190px;height:auto;object-fit:contain;object-position:center;mix-blend-mode:normal;opacity:1}
+    .bc-brand{width:100%;max-width:300px;height:190px;margin:0 auto 20px;display:grid;place-items:center;overflow:hidden;border:1px solid #59616b;border-radius:8px;background:#08090b}.bc-brand img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;mix-blend-mode:normal;opacity:1}
     .bc-rule{height:1px;background:linear-gradient(90deg,transparent,#858d97,transparent);margin:0 auto 21px}
     .bc-rule-short{width:72%;margin:24px auto}
     .bc-kicker{margin:0 0 13px;color:#aeb5bd;font-size:9px;letter-spacing:3px;font-weight:700}
@@ -51,7 +52,7 @@ export default function BusinessCardClient() {
     .bc-share{margin-top:12px;padding:9px;border:0;background:transparent;color:#aeb5bd;font-size:9px;letter-spacing:1.5px;cursor:pointer}
     .bc-notice{min-height:14px;margin:3px 0 0;color:#c5cbd2;font-size:10px}
     footer{margin-top:15px;color:#8d959e;font-size:8px;letter-spacing:2.5px}
-    @media(max-width:380px){.bc-card{padding:24px 19px 18px}.bc-brand{max-width:260px;min-height:130px}.bc-brand img{max-height:160px}}
+    @media(max-width:380px){.bc-card{padding:24px 19px 18px}.bc-brand{max-width:260px;height:160px}}
   `}</style>
   </main>;
 }
