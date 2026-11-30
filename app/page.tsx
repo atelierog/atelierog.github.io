@@ -30,6 +30,7 @@ export default function Home() {
         <Marquee />
         <StudioIntro />
         <ServicesSection />
+        <PortfolioSection />
         <ProductsSection />
         <ApproachSection />
         <AboutSection />
