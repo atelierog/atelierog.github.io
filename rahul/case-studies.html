@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected product case studies by Rahul Kumar: Gym Manager, Digital Vision, Invitation Studio and Event Entry Register.">
+  <title>Project Case Studies | Rahul Kumar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">RK<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="index.html#work">Selected work</a><a href="index.html#experience">Experience</a></nav>
+    <a class="header-contact" href="mailto:rkbarnwal789@gmail.com">Contact ↗</a>
+  </header>
+  <main id="main" class="case-wrap">
+    <section class="case-intro">
+      <p class="eyebrow">PRODUCT WORK · SELECTED CASE STUDIES</p>
+      <h1>From problem to <span>practical product.</span></h1>
+      <p>These case studies explain the problem each project addresses, the product decisions behind it, what has been built and what remains unfinished. They describe independent project work, not client results or production outcomes that have not been verified.</p>
+      <a class="text-link" href="index.html">← Back to portfolio</a>
+    </section>
+
+    <nav class="case-index" aria-label="Case study navigation">
+      <a href="#gym">01 <span>Gym Manager</span></a>
+      <a href="#digital">02 <span>Digital Vision</span></a>
+      <a href="#invitation">03 <span>Invitation Studio</span></a>
+      <a href="#event">04 <span>Event Entry</span></a>
+    </nav>
+
+    <article class="case-study" id="gym">
+      <header class="case-heading">
+        <div><p class="eyebrow">01 / SAAS · OPERATIONS</p><h2>Gym Manager</h2><p class="case-deck">A mobile-first operating system for the everyday work of an independent gym.</p></div>
+        <span class="status status-progress">In development</span>
+      </header>
+      <div class="case-meta"><div><small>MY ROLE</small><b>Product definition & implementation</b></div><div><small>PRODUCT TYPE</small><b>Multi-tenant SaaS / PWA</b></div><div><small>STACK</small><b>React, Vite, Supabase, PostgreSQL</b></div></div>
+      <section class="case-block"><h3>Problem</h3><p>Small gyms may manage member records, attendance, membership expiry and payments across paper registers or spreadsheets. These fragmented records make routine questions harder to answer: who is active, who attended, what is due and which memberships need renewal?</p></section>
+      <section class="case-block"><h3>Product approach</h3><p>Rather than build a large all-in-one gym platform, I defined V1 around the front-desk workflow: member and trainer records, membership lifecycle, payments and dues, attendance, operational reports and reminders.</p></section>
+      <section class="case-block"><h3>Key decisions</h3><ul><li>Design mobile-first for staff working at the gym rather than assuming desktop-only use.</li><li>Keep V1 focused; defer POS, inventory, payroll, CRM, classes and multi-branch scheduling.</li><li>Use a gym-level tenant boundary and database-enforced Row Level Security.</li><li>Keep sensitive operations server-authoritative and money-changing workflows transactional.</li><li>Validate attendance rules on the server, including membership validity, location/radius and duplicate open visits.</li></ul></section>
+      <section class="case-block"><h3>Current build & next validation</h3><p>The product scope, architecture and security model are documented; implementation and hardening are ongoing. The next meaningful validation is to test complete front-desk tasks with gym staff, compare the workflow against their current process and verify access boundaries before calling the system production-ready.</p></section>
+      <div class="case-bottom"><a href="https://github.com/atelierog/gym-management-system" target="_blank" rel="noopener noreferrer">Source code & technical documentation ↗</a><a href="https://gym-management-system.atelierog-co.workers.dev/" target="_blank" rel="noopener noreferrer">Open current build ↗</a></div>
+    </article>
+
+    <article class="case-study" id="digital">
+      <header class="case-heading">
+        <div><p class="eyebrow">02 / PLATFORM · MULTI-TENANT SAAS</p><h2>Atelier OG Digital Vision</h2><p class="case-deck">A reusable business platform for catalogues, digital experiences and operational workflows.</p></div>
+        <span class="status status-progress">Active development</span>
+      </header>
+      <div class="case-meta"><div><small>MY ROLE</small><b>Product concept, architecture & build</b></div><div><small>PRODUCT TYPE</small><b>Multi-tenant business platform</b></div><div><small>STACK</small><b>React, Supabase, PostgreSQL, Cloudflare</b></div></div>
+      <section class="case-block"><h3>Problem</h3><p>Different small businesses need a digital catalogue, customer-facing experience and operational workflows, but creating a separate software foundation for every industry adds repeated work and inconsistent systems.</p></section>
+      <section class="case-block"><h3>Product approach</h3><p>I reframed the product from a restaurant-only menu into a business-first platform. A business is the tenant; catalogues and customer experiences are modules that can be configured for different business types.</p></section>
+      <section class="case-block"><h3>Key decisions</h3><ul><li>Model the tenant as a business rather than hard-coding the platform around restaurants.</li><li>Make the catalogue the reusable core; a restaurant menu is one possible customer-facing experience.</li><li>Separate platform administration from each business workspace.</li><li>Use business members and module entitlements to shape access.</li><li>Enforce tenant boundaries through server/database controls rather than relying on UI visibility.</li></ul></section>
+      <section class="case-block"><h3>Current build & next validation</h3><p>The current rebuild documents platform administration, business workspaces, invitations, module entitlements and catalogue management. The project is still under active implementation. The next step is to validate one complete business journey—from onboarding and catalogue setup to a customer interaction—before expanding into additional modules.</p></section>
+      <div class="case-bottom"><a href="https://github.com/atelierog/atelier-og-digital-menu" target="_blank" rel="noopener noreferrer">Source code & product documentation ↗</a></div>
+    </article>
+
+    <article class="case-study" id="invitation">
+      <header class="case-heading">
+        <div><p class="eyebrow">03 / CUSTOMER TOOL · WEB APP</p><h2>Luxury Invitation Studio</h2><p class="case-deck">A no-login browser tool for creating and exporting personalised invitations.</p></div>
+        <span class="status status-live">Live demo</span>
+      </header>
+      <div class="case-meta"><div><small>MY ROLE</small><b>Concept, interface & implementation</b></div><div><small>PRODUCT TYPE</small><b>Browser-based design tool</b></div><div><small>STACK</small><b>HTML, CSS, JavaScript, Canvas</b></div></div>
+      <section class="case-block"><h3>User need</h3><p>Someone preparing an invitation needs to customise wording and appearance without learning a complex design application, creating an account or relying on a paid API.</p></section>
+      <section class="case-block"><h3>Product approach</h3><p>I built a self-contained browser experience where users can choose an occasion and layout, edit text and visual styling, preview the result and export it for sharing or printing.</p></section>
+      <section class="case-block"><h3>Implemented features</h3><ul><li>13 occasion presets with editable copy.</li><li>Typography, sizing, colour, alignment, border and background controls.</li><li>Portrait, square and landscape formats with text auto-shrink to reduce overflow.</li><li>PNG export at 2× or 3×, copy text and print/save as PDF.</li><li>Save and reload a draft in the same browser.</li><li>Self-hosted fonts and no login, database or paid API dependency.</li></ul></section>
+      <section class="case-block"><h3>Trade-offs & limitations</h3><p>Drafts are stored only in the current browser; background images are not saved with drafts. Non-Latin scripts may fall back to device fonts. These limits are documented rather than hidden.</p></section>
+      <div class="case-bottom"><a href="https://atelierog.github.io/Invitation_Card/" target="_blank" rel="noopener noreferrer">Open live demo ↗</a><a href="https://github.com/atelierog/Invitation_Card" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+    </article>
+
+    <article class="case-study" id="event">
+      <header class="case-heading">
+        <div><p class="eyebrow">04 / OPERATIONS · LIGHTWEIGHT WEB TOOL</p><h2>Event Entry Register</h2><p class="case-deck">A simple digital register for recording and exporting event attendee details.</p></div>
+        <span class="status status-progress">Project build</span>
+      </header>
+      <div class="case-meta"><div><small>MY ROLE</small><b>Workflow design & implementation</b></div><div><small>PRODUCT TYPE</small><b>Mobile-friendly web register</b></div><div><small>STACK</small><b>HTML, CSS, JavaScript, localStorage</b></div></div>
+      <section class="case-block"><h3>Problem</h3><p>Event teams need a quick way to record attendee details and retrieve a clean list without maintaining a paper register or manually formatting a spreadsheet after the event.</p></section>
+      <section class="case-block"><h3>Product approach</h3><p>The tool keeps the workflow deliberately small: enter event details, add attendee records, search or remove entries, and export the list for follow-up or record keeping.</p></section>
+      <section class="case-block"><h3>Implemented features</h3><ul><li>Event location and date fields.</li><li>Customer name and phone entry.</li><li>Search, delete and clear actions with automatic serial numbering.</li><li>Excel export with CSV fallback.</li></ul></section>
+      <section class="case-block"><h3>Trade-offs & limitations</h3><p>Records are stored in the current browser using localStorage; there is no central database or cross-device sync. Excel export uses a third-party library loaded from a CDN and needs an internet connection. Teams should export regular backups.</p></section>
+      <div class="case-bottom"><a href="https://github.com/atelierog/Event-Entry" target="_blank" rel="noopener noreferrer">Source code & feature notes ↗</a></div>
+    </article>
+
+    <section class="case-disclaimer"><b>How to read these case studies</b><p>These are independent projects. Where user research, customer deployment, adoption figures or business outcomes have not been formally measured, they are not claimed. Project status and known limitations are included so reviewers can assess the work accurately.</p></section>
+    <section class="case-cta"><p class="eyebrow">MORE ABOUT MY WORK</p><h2>Want to see the wider picture?</h2><p>Explore the portfolio, source repositories or get in touch.</p><div><a class="button button-primary" href="index.html#work">Back to portfolio ↗</a><a class="text-link" href="mailto:rkbarnwal789@gmail.com">Contact Rahul ↗</a></div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="index.html">RK<span>.</span></a><p>Rahul Kumar · Jamshedpur, India</p><div><a href="index.html">Portfolio</a><a href="resume.html">Professional snapshot</a></div></footer>
+</body>
+</html>
