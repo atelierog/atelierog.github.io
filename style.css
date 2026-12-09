@@ -278,3 +278,50 @@
 .product-link:hover{color:#fff}
 @media(max-width:900px){.product-grid{grid-template-columns:1fr 1fr}.product-card:last-child{grid-column:1/-1}}
 @media(max-width:680px){.product-grid{grid-template-columns:1fr;gap:13px;margin-top:30px}.product-card:last-child{grid-column:auto}.product-visual{min-height:190px}.product-copy{padding:19px}.product-copy h3{font-size:21px}}
+
+
+/* =========================================
+   ATELIER OG HOMEPAGE REDESIGN — V1
+   Balanced graphite / platinum direction
+   Scoped to the homepage hero and header.
+========================================= */
+.site-header{min-height:82px;padding-inline:clamp(20px,6vw,88px);background:rgba(10,10,11,.96);border-bottom:1px solid rgba(255,255,255,.1)}
+.brand img{width:116px;height:56px;object-fit:contain;border-radius:0}
+.nav{gap:clamp(16px,2.4vw,32px);font-size:10px;letter-spacing:1.45px}
+.nav a{color:#d8d8d8}
+.nav a:hover{color:#d7c49a}
+.hero-redesign{min-height:min(790px,calc(100svh - 82px));padding:clamp(72px,8vw,112px) clamp(22px,7vw,104px);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:clamp(30px,6vw,92px);align-items:center;background:#0b0b0c;color:#f4f2ed;isolation:isolate}
+.hero-grid-glow{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 48%,rgba(196,177,135,.12),transparent 37%),linear-gradient(115deg,transparent 0 48%,rgba(255,255,255,.018) 48.1% 48.25%,transparent 48.35%);mask-image:linear-gradient(to bottom,#000,transparent 96%)}
+.hero-copy-block{width:100%;max-width:720px;padding:22px 0;z-index:2}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 28px;color:#c8b991;font-size:9px;letter-spacing:3.2px;font-weight:700}
+.hero-eyebrow span{width:28px;height:1px;background:#c8b991;display:inline-block}
+.hero-heading{max-width:760px;margin:0;font-size:clamp(46px,6.3vw,86px);line-height:.99;letter-spacing:-.065em;font-weight:600;color:#f4f2ed}
+.hero-heading em{font-style:normal;color:#c9c8c4;font-weight:400}
+.hero-redesign .hero-copy{max-width:520px;margin:28px 0 24px;color:#aaa9a5;font-size:clamp(15px,1.55vw,18px);line-height:1.85}
+.hero-capabilities{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 34px;color:#d6d4cf;font-size:9px;letter-spacing:1.1px;text-transform:uppercase}
+.hero-capabilities i{width:3px;height:3px;background:#a68e5e;border-radius:50%}
+.hero-redesign .actions{gap:12px}
+.hero-redesign .button{min-height:50px;padding:0 22px;gap:15px;font-size:9px;letter-spacing:1.35px;transition:transform .25s ease,background .25s ease,border-color .25s ease}
+.hero-redesign .button:hover{transform:translateY(-2px)}
+.hero-redesign .button-gold{background:#c9b78e;color:#111}
+.hero-redesign .button-gold:hover{background:#e0d1ad}
+.hero-redesign .button-outline{border-color:#555;color:#eee}
+.hero-redesign .button-outline:hover{border-color:#c9b78e;color:#e0d1ad}
+.hero-footnote{margin:52px 0 0;color:#73716b;font-size:8px;letter-spacing:2.3px}
+.hero-showcase{position:relative;justify-self:end;width:min(100%,510px);aspect-ratio: .91 / 1;min-height:390px;overflow:hidden;border:1px solid rgba(211,198,166,.28);background:linear-gradient(145deg,#1b1b1c 0%,#101011 54%,#242321 100%);box-shadow:0 28px 90px rgba(0,0,0,.35)}
+.hero-showcase:before{content:"";position:absolute;inset:13% 10%;border:1px solid rgba(210,195,158,.14);transform:rotate(-12deg);border-radius:50%;pointer-events:none}
+.hero-showcase:after{content:"";position:absolute;width:70%;aspect-ratio:1;left:15%;top:17%;border:1px solid rgba(210,195,158,.2);border-radius:50%;box-shadow:0 0 0 24px rgba(210,195,158,.025),0 0 0 70px rgba(210,195,158,.018);pointer-events:none}
+.showcase-topline,.showcase-bottom{position:absolute;left:26px;right:26px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.showcase-topline{top:24px;color:#a9a59a;font-size:8px;letter-spacing:2px}
+.showcase-bottom{bottom:26px;align-items:flex-end;color:#99958b;font-size:8px;letter-spacing:2px}
+.showcase-bottom b{color:#e0d8c6;font-size:9px;font-weight:600;letter-spacing:2px}
+.showcase-monogram{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#e5e1d8;font-family:Georgia,serif;font-size:clamp(90px,13vw,158px);font-weight:400;letter-spacing:-.1em;text-shadow:0 10px 40px #0008;z-index:1}
+.showcase-monogram span{position:absolute;margin:112px 0 0 160px;color:#c9b78e;font-family:Arial,sans-serif;font-size:18px;letter-spacing:0}
+.showcase-orbit{position:absolute;z-index:1;border:1px solid rgba(210,195,158,.25);border-radius:50%;pointer-events:none}
+.orbit-a{width:76%;height:29%;left:12%;top:36%;transform:rotate(-34deg)}
+.orbit-b{width:88%;height:36%;left:6%;top:32%;transform:rotate(42deg);border-color:rgba(210,195,158,.13)}
+.showcase-index{position:absolute;right:25px;top:50%;display:flex;flex-direction:column;gap:12px;z-index:2;color:#77736a;font-size:8px}
+.showcase-index span:first-child{color:#e0d1ad}
+@media(max-width:900px){.hero-redesign{grid-template-columns:1fr  .82fr;gap:26px;padding-inline:clamp(22px,5vw,48px)}.hero-heading{font-size:clamp(44px,6vw,68px)}.hero-showcase{min-height:330px}.showcase-monogram{font-size:clamp(80px,12vw,120px)}}
+@media(max-width:680px){.site-header{min-height:70px}.brand img{width:100px;height:48px}.hero-redesign{min-height:auto;grid-template-columns:1fr;padding:68px 22px 46px;gap:42px}.hero-copy-block{padding:0}.hero-eyebrow{margin-bottom:22px;font-size:8px;letter-spacing:2.5px}.hero-heading{font-size:clamp(43px,12vw,62px);letter-spacing:-.06em}.hero-redesign .hero-copy{font-size:14px;line-height:1.8;margin:22px 0}.hero-capabilities{gap:9px;font-size:8px;margin-bottom:27px}.hero-redesign .actions{display:grid;grid-template-columns:1fr 1fr}.hero-redesign .button{padding:0 12px;font-size:8px;letter-spacing:.8px}.hero-footnote{margin-top:34px;font-size:7px}.hero-showcase{justify-self:stretch;width:100%;min-height:310px;aspect-ratio:1.08/1}.showcase-topline,.showcase-bottom{left:18px;right:18px}.showcase-topline{top:18px}.showcase-bottom{bottom:18px}.showcase-monogram{font-size:clamp(96px,25vw,140px)}.showcase-monogram span{margin:94px 0 0 128px}.showcase-index{right:17px}}
+@media(prefers-reduced-motion:reduce){.hero-redesign .button{transition:none}}
