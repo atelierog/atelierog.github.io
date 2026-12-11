@@ -241,3 +241,47 @@
 
 /* BUSINESS EXCEL MANAGER */
 .service-item .item-body ul li strong{color:#333}
+
+
+/* ATELIER OG — CINEMATIC HERO V4 */
+.site-header.hero-header{position:absolute;top:0;left:0;right:0;min-height:96px;padding:0 clamp(22px,6.8vw,114px);background:linear-gradient(180deg,rgba(5,6,7,.78),rgba(5,6,7,.08));border:0;backdrop-filter:none;z-index:20}
+.hero-header .brand img{width:138px;max-height:66px}
+.hero-header .nav{gap:clamp(15px,2.35vw,38px);font-size:13px;letter-spacing:0;text-transform:none}
+.hero-header .nav a{color:#eee}
+.hero-header .nav a.active{color:#fff;position:relative}
+.hero-header .nav a.active:after{content:"";position:absolute;left:0;right:0;bottom:-13px;height:1px;background:#fff}
+.hero-header .header-cta{display:inline-flex;align-items:center;gap:18px;border:1px solid rgba(255,255,255,.78);border-radius:30px;padding:10px 18px;font-size:13px;white-space:nowrap}
+.hero-header .header-cta span{font-size:18px;line-height:1}
+.hero{min-height: min(940px,100svh);max-height:none;height:min(940px,100svh);padding:150px clamp(22px,6.8vw,114px) 105px;align-items:center;background:#08090b url("atelier-og-hero.webp") center center/cover no-repeat;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,8,.72) 0%,rgba(5,6,8,.56) 36%,rgba(5,6,8,.05) 75%),linear-gradient(0deg,rgba(5,6,8,.28),transparent 36%);z-index:1;pointer-events:none}
+.hero-content{width:min(760px,58%);padding:30px 0 20px;z-index:3}
+.hero-kicker{font-size:12px;letter-spacing:3px;font-weight:500;color:#f0f0f0;margin:0 0 36px;white-space:nowrap}
+.hero-kicker span{padding:0 8px;color:#aaa}
+.hero-heading{font-size:clamp(48px,5.2vw,78px);font-weight:400;line-height:1.12;letter-spacing:-3.6px;color:#f8f8f8;margin:0;max-width:800px}
+.hero-heading span{color:#c7c8ca}
+.hero .hero-copy{font-size:clamp(16px,1.3vw,20px);line-height:1.55;max-width:535px;color:#f0f0f0;margin:28px 0 38px}
+.hero .actions{gap:20px}
+.hero .button{min-height:51px;padding:0 25px;border-radius:30px;font-size:14px;letter-spacing:0;text-transform:none;font-weight:500;gap:22px}
+.hero .button span{font-size:19px;line-height:1}
+.hero .button-light{background:#f6f6f6;color:#111;border:1px solid #f6f6f6}
+.hero .button-light:hover{background:#ddd}
+.hero .button-outline{border:1px solid rgba(255,255,255,.8);color:#fff;background:rgba(0,0,0,.12)}
+.hero .button-outline:hover{background:#fff;color:#111;border-color:#fff}
+.scroll-prompt{position:absolute;left:clamp(22px,6.8vw,114px);bottom:55px;z-index:4;display:flex;align-items:center;gap:22px;font-size:10px;letter-spacing:2.5px;color:#f5f5f5}
+.scroll-prompt span{display:block;width:50px;height:1px;background:#fff}
+.scroll-prompt b{font-size:16px;font-weight:400}
+#industries{scroll-margin-top:100px}
+@media(max-width:1050px){.hero-header .nav{gap:15px}.hero-header .nav a{font-size:11px}.hero-header .brand img{width:118px}.hero-header .header-cta{padding:9px 13px;font-size:11px}.hero-content{width:62%}.hero-kicker{font-size:10px;letter-spacing:2px}}
+@media(max-width:760px){
+ .site-header.hero-header{min-height:72px;padding:0 18px}.hero-header .brand img{width:112px;max-height:52px}.hero-header .header-cta{display:none}
+ .hero-header .nav{display:none;position:absolute;top:72px;left:0;right:0;padding:12px 20px 20px;background:rgba(7,8,9,.97);flex-direction:column;align-items:stretch;gap:0}
+ .hero-header .nav.open{display:flex}.hero-header .nav a{padding:12px 5px;font-size:13px}.hero-header .nav a.active:after{display:none}
+ .hero{height:auto;min-height:850px;max-height:none;padding:140px 22px 120px;background-position:58% center;align-items:flex-start}
+ .hero:before{background:linear-gradient(90deg,rgba(5,6,8,.84),rgba(5,6,8,.55) 60%,rgba(5,6,8,.18)),linear-gradient(0deg,rgba(5,6,8,.45),transparent 55%)}
+ .hero-content{width:100%;padding:42px 0 0}.hero-kicker{font-size:9px;letter-spacing:1.5px;white-space:normal;line-height:2;margin-bottom:25px}.hero-kicker span{padding:0 3px}
+ .hero-heading{font-size:clamp(43px,10vw,62px);letter-spacing:-2.4px;line-height:1.12}
+ .hero .hero-copy{font-size:16px;max-width:390px;margin:23px 0 30px}
+ .hero .actions{gap:12px}.hero .button{min-height:48px;padding:0 17px;font-size:12px;gap:12px}
+ .scroll-prompt{left:22px;bottom:36px;font-size:9px;gap:13px}.scroll-prompt span{width:35px}
+}
+@media(max-width:390px){.hero{min-height:810px}.hero-heading{font-size:42px}.hero .actions{align-items:stretch;flex-direction:column;max-width:230px}}
