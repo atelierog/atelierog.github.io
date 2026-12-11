@@ -285,3 +285,49 @@
  .scroll-prompt{left:22px;bottom:36px;font-size:9px;gap:13px}.scroll-prompt span{width:35px}
 }
 @media(max-width:390px){.hero{min-height:810px}.hero-heading{font-size:42px}.hero .actions{align-items:stretch;flex-direction:column;max-width:230px}}
+
+
+/* DEVICE MOCKUP BRANDING + RESPONSIVE HERO FIT */
+.hero{isolation:isolate;background-size:cover;background-position:center center}
+.hero .hero-backdrop{position:absolute;inset:0;z-index:1;pointer-events:none}
+.device-brand{position:absolute;z-index:2;pointer-events:none;display:flex;align-items:center;justify-content:center}
+.device-brand img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 1px 5px rgba(0,0,0,.45))}
+.device-brand-laptop{left:65.4%;top:40.4%;width:9.2%;transform:translate(-50%,-50%)}
+.device-brand-phone{left:80.2%;top:81.8%;width:3.1%;transform:translate(-50%,-50%)}
+@media(min-width:761px) and (max-width:1100px){
+ .hero{min-height:760px;height:82svh;padding:130px 5vw 95px;background-position:56% center}
+ .hero-content{width:53%;max-width:590px}
+ .hero-heading{font-size:clamp(48px,6vw,68px)}
+ .device-brand-laptop{left:68%;top:41%;width:10%}
+ .device-brand-phone{left:82%;top:82%;width:3.5%}
+}
+@media(max-width:760px){
+ .hero{height:auto;min-height:790px;max-height:none;padding:118px 22px 310px;background-size:auto 56%;background-position: right bottom;background-repeat:no-repeat;background-color:#08090b}
+ .hero:before{background:linear-gradient(180deg,rgba(5,6,8,.98) 0%,rgba(5,6,8,.92) 42%,rgba(5,6,8,.45) 72%,rgba(5,6,8,.16) 100%)}
+ .hero-content{width:100%;max-width:620px;padding:24px 0 0}
+ .hero-heading{max-width:620px;font-size:clamp(42px,8.8vw,62px);letter-spacing:-2.3px}
+ .hero-copy{max-width:500px}
+ .device-brand-laptop{left:73%;top:auto;bottom:17.5%;width:13%;transform:translate(-50%,0)}
+ .device-brand-phone{left:87%;top:auto;bottom:8.5%;width:4.8%;transform:translate(-50%,0)}
+ .scroll-prompt{bottom:25px}
+}
+@media(max-width:430px){
+ .hero{min-height:780px;padding:112px 18px 275px;background-size:auto 48%;background-position: right bottom}
+ .hero-content{padding-top:18px}
+ .hero-kicker{font-size:8px;letter-spacing:1.15px;line-height:1.9;margin-bottom:22px}
+ .hero-heading{font-size:clamp(39px,10.2vw,48px);letter-spacing:-1.9px;line-height:1.12}
+ .hero-copy{font-size:14px;line-height:1.55;margin:18px 0 25px;max-width:340px}
+ .hero .actions{flex-direction:row;flex-wrap:wrap;gap:9px}
+ .hero .button{width:auto;min-height:43px;padding:0 14px;font-size:11px;gap:10px}
+ .device-brand-laptop{left:73%;bottom:17%;width:14%}
+ .device-brand-phone{left:87%;bottom:8.2%;width:5%}
+}
+@media(max-width:360px){
+ .hero{min-height:760px;padding-bottom:250px;background-size:auto 44%}
+ .hero-heading{font-size:37px}
+ .hero .button{font-size:10px;padding:0 11px}
+}
+@media(min-width:761px) and (max-height:720px){
+ .hero{height:auto;min-height:680px;padding-top:125px;padding-bottom:90px}
+ .hero-content{padding:12px 0}
+}
