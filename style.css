@@ -331,3 +331,65 @@
  .hero{height:auto;min-height:680px;padding-top:125px;padding-bottom:90px}
  .hero-content{padding:12px 0}
 }
+
+
+/* MOBILE HERO REFINEMENT — screenshot feedback */
+@media(max-width:760px){
+  .hero{
+    min-height:760px;
+    padding:112px 22px 285px;
+    background-size:auto 52%;
+    background-position:center bottom;
+  }
+  .hero:before{
+    background:linear-gradient(180deg,
+      rgba(5,6,8,.99) 0%,
+      rgba(5,6,8,.97) 39%,
+      rgba(5,6,8,.78) 54%,
+      rgba(5,6,8,.16) 77%,
+      rgba(5,6,8,.08) 100%);
+  }
+  .hero-content{padding-top:18px}
+  .hero .actions{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    width:100%;
+    max-width:470px;
+  }
+  .hero .actions .button{
+    width:100%;
+    min-width:0;
+    padding:0 10px;
+    white-space:nowrap;
+    font-size:clamp(10px,2.6vw,12px);
+    gap:8px;
+  }
+  .device-brand-laptop{
+    left:72%;
+    bottom:17.5%;
+    width:19%;
+  }
+  .device-brand-phone{
+    left:87%;
+    bottom:8.2%;
+    width:7%;
+  }
+}
+@media(max-width:430px){
+  .hero{
+    min-height:740px;
+    padding:108px 18px 270px;
+    background-size:auto 49%;
+    background-position:58% bottom;
+  }
+  .hero .actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .hero .actions .button{font-size:10px;padding:0 8px;gap:6px}
+  .device-brand-laptop{left:72%;bottom:17%;width:20%}
+  .device-brand-phone{left:87%;bottom:8%;width:7.5%}
+  .scroll-prompt{bottom:22px}
+}
+@media(max-width:360px){
+  .hero{min-height:730px;padding-bottom:255px}
+  .hero .actions{grid-template-columns:1fr;max-width:230px}
+}
