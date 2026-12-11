@@ -43,7 +43,7 @@ export default function App() {
   }
   return <>
     <header className="header">
-      <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Atelier OG home"><span className="wordmark-symbol">A<span>O</span>G</span><span className="wordmark-name">ATELIER OG</span></a>
+      <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Atelier OG home"><img className="logo-image" src="/atelier-og-logo.svg" alt="Atelier OG"/></a>
       <button className="menu-toggle" onClick={()=>setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle navigation"><span/><span/></button>
       <nav className={menuOpen?"nav nav-open":"nav"} aria-label="Main navigation">
         {[["About","#about"],["Services","#services"],["Products","#products"],["Industries","#industries"],["Work","#work"]].map(([label,href])=><a key={label} href={href} onClick={closeMenu}>{label}</a>)}
@@ -105,6 +105,6 @@ export default function App() {
         </form>
       </section>
     </main>
-    <footer className="footer"><a className="wordmark footer-brand" href="#home"><span className="wordmark-symbol">A<span>O</span>G</span><span className="wordmark-name">ATELIER OG</span></a><p>Digital Solutions. Smarter Businesses.</p><span>© {new Date().getFullYear()} ATELIER OG. ALL RIGHTS RESERVED.</span><a href="#home" className="back-top">BACK TO TOP ↑</a></footer>
+    <footer className="footer"><a className="wordmark footer-brand" href="#home"><img className="logo-image" src="/atelier-og-logo.svg" alt="Atelier OG"/></a><p>Digital Solutions. Smarter Businesses.</p><span>© {new Date().getFullYear()} ATELIER OG. ALL RIGHTS RESERVED.</span><a href="#home" className="back-top">BACK TO TOP ↑</a></footer>
   </>;
 }
