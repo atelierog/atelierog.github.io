@@ -393,3 +393,85 @@
   .hero{min-height:730px;padding-bottom:255px}
   .hero .actions{grid-template-columns:1fr;max-width:230px}
 }
+
+
+/* FINAL HERO COMPOSITION — compact mobile, wide desktop */
+.hero{
+  height:100svh;
+  min-height:680px;
+  max-height:980px;
+  padding:145px clamp(24px,6.8vw,108px) 90px;
+  background-image:url("atelier-og-hero.webp");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  background-color:#08090b;
+}
+.hero:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(5,6,8,.78) 0%,rgba(5,6,8,.58) 34%,rgba(5,6,8,.12) 68%,rgba(5,6,8,.03) 100%),linear-gradient(0deg,rgba(5,6,8,.25),transparent 38%);
+}
+.hero-content{width:min(760px,56%);padding:0;z-index:3}
+.hero-kicker{font-size:11px;letter-spacing:2.3px;line-height:1.9;margin:0 0 30px;color:#eee}
+.hero-heading{font-size:clamp(48px,5.2vw,78px);font-weight:400;line-height:1.1;letter-spacing:-3px}
+.hero-heading span{color:#c7c8ca}
+.hero .hero-copy{font-size:clamp(15px,1.25vw,19px);line-height:1.55;max-width:520px;margin:26px 0 34px;color:#ededed}
+.hero .actions{display:flex;flex-wrap:nowrap;gap:16px}
+.hero .button{min-height:49px;padding:0 23px;border-radius:28px;font-size:13px;letter-spacing:0;text-transform:none;white-space:nowrap}
+.hero .button-light{background:#f6f6f6;color:#111;border:1px solid #f6f6f6}
+.hero .button-outline{border:1px solid rgba(255,255,255,.85);color:#fff;background:rgba(0,0,0,.12)}
+.device-brand-laptop{left:65.4%;top:40.4%;width:9.2%;transform:translate(-50%,-50%)}
+.device-brand-phone{left:80.2%;top:81.8%;width:3.1%;transform:translate(-50%,-50%)}
+.scroll-prompt{bottom:34px}
+@media(min-width:761px) and (max-width:1100px){
+ .hero{min-height:680px;height:100svh;padding:130px 5vw 85px;background-position:center}
+ .hero-content{width:55%}
+ .hero-heading{font-size:clamp(48px,5.8vw,66px)}
+}
+@media(max-width:760px){
+ .hero{
+   height:100svh;
+   min-height:690px;
+   max-height:900px;
+   padding:112px 22px 76px;
+   align-items:flex-start;
+   background-size:auto 51%;
+   background-position:right bottom;
+ }
+ .hero:before{
+   background:linear-gradient(180deg,rgba(5,6,8,.99) 0%,rgba(5,6,8,.96) 37%,rgba(5,6,8,.78) 51%,rgba(5,6,8,.18) 78%,rgba(5,6,8,.12) 100%);
+ }
+ .hero-content{width:100%;max-width:560px;padding:24px 0 0}
+ .hero-kicker{font-size:9px;letter-spacing:1.45px;line-height:1.8;margin-bottom:22px;max-width:440px}
+ .hero-heading{font-size:clamp(36px,7.3vw,52px);letter-spacing:-1.9px;line-height:1.12;max-width:560px}
+ .hero .hero-copy{font-size:14px;line-height:1.5;max-width:440px;margin:19px 0 24px}
+ .hero .actions{display:flex;flex-direction:row;flex-wrap:nowrap;gap:9px;width:auto;max-width:100%}
+ .hero .actions .button{width:auto;min-width:0;min-height:43px;padding:0 13px;font-size:10px;gap:8px}
+ .device-brand-laptop{left:auto;right:25%;top:auto;bottom:17%;width:15%;transform:none}
+ .device-brand-phone{left:auto;right:9%;top:auto;bottom:8%;width:5.7%;transform:none}
+ .scroll-prompt{left:22px;bottom:18px;font-size:8px;gap:12px;letter-spacing:1.8px}
+ .scroll-prompt span{width:32px}
+}
+@media(max-width:430px){
+ .hero{min-height:680px;padding:105px 18px 68px;background-size:auto 49%;background-position:right bottom}
+ .hero-content{padding-top:20px}
+ .hero-kicker{font-size:8px;letter-spacing:1.1px;line-height:1.8;margin-bottom:20px;max-width:360px}
+ .hero-heading{font-size:clamp(34px,8.5vw,41px);letter-spacing:-1.6px;line-height:1.13}
+ .hero .hero-copy{font-size:13px;max-width:350px;margin:17px 0 22px}
+ .hero .actions{gap:7px}
+ .hero .actions .button{font-size:9px;padding:0 10px;min-height:41px;gap:6px}
+ .device-brand-laptop{right:25%;bottom:17%;width:16%}
+ .device-brand-phone{right:9%;bottom:8%;width:6%}
+}
+@media(max-width:360px){
+ .hero{min-height:650px;padding-left:15px;padding-right:15px;background-size:auto 46%}
+ .hero-heading{font-size:32px}
+ .hero .actions .button{font-size:8px;padding:0 8px}
+ .hero-kicker{font-size:7px}
+ .device-brand-laptop{right:25%;bottom:16%;width:16%}
+ .device-brand-phone{right:8%;bottom:7.5%;width:6%}
+}
