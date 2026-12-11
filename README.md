@@ -1,50 +1,55 @@
-# Rahul Kumar — Product Builder | SaaS | AI & Automation
+# Atelier OG — Official Website
 
-I’m Rahul Kumar, an early-career product builder based in Jamshedpur, India, currently pursuing a Bachelor of Computer Applications (BCA) while working as a Retail Gemologist at Titan Company Limited (Tanishq).
+One-page corporate website for **Atelier OG**, positioned as both a digital solutions agency and a software product company.
 
-I’m interested in building practical software products that solve real operational problems — especially SaaS, AI-assisted workflows, automation, and customer-facing digital experiences.
+## Positioning
+- **Brand:** Atelier OG
+- **Core message:** Digital Solutions. Smarter Businesses.
+- **Business model:** Services + Products
+- **Audience:** Small businesses, medium businesses, startups and enterprises
+- **Domain:** https://atelierog.co.in
 
-## What I build
+## One-page sections
+1. Hero
+2. About
+3. Services
+4. Products
+5. Industries
+6. Selected work
+7. Process
+8. Contact
 
-- **SaaS products** — multi-tenant systems with role-based access and business workflows
-- **AI & automation** — practical automation concepts for reducing repetitive work and improving decision-making
-- **Business systems** — dashboards, catalogues, QR workflows and operational tools
-- **Product experiences** — requirements, user flows, UX thinking, MVP definition and implementation
+## Approved service categories
+- Design
+- Excel & Data
+- Digital Tools
+- Business Automation
 
-## Featured projects
+## Technology
+- React + TypeScript + Vite
+- Tailwind CSS available for utility styling; custom CSS tokens for the brand system
+- Cloudflare Pages deployment target
+- GitHub source control
+- Static-first; no database or authentication required for the marketing site
 
-### Gym Manager
-A mobile-first, multi-tenant gym management SaaS with PostgreSQL/Supabase, role-based portals, attendance, memberships, payments, reports and audit logging.
+## Local development
+```bash
+npm install
+npm run dev
+npm run build
+npm run preview
+```
 
-Repository: https://github.com/atelierog/gym-management-system
+## Deployment
+Cloudflare Pages build settings:
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Root directory: `/`
 
-### Atelier OG — Business OS
-A multi-tenant business platform foundation designed around businesses, members, module entitlements, catalogues, customers, orders, inquiries and automation.
+Connect the custom domain `atelierog.co.in` after validating the production build and DNS configuration.
 
-Repository: https://github.com/atelierog/atelier-og-digital-menu
-
-### Tanishq Bistupur Review Workflow
-A practical QR/review workflow developed around a real retail environment.
-
-Repository: https://github.com/atelierog/tanishq-bistupur-review
-
-## Product approach
-
-I like working from the problem first:
-
-**Problem → Requirements → User Flow → MVP → Build → Test → Feedback → Iterate**
-
-My current projects are hands-on builds, so I work across product thinking and implementation rather than treating product and technology as separate disciplines.
-
-## Technical areas
-
-`JavaScript` · `React` · `Vite` · `Supabase` · `PostgreSQL` · `REST APIs` · `Cloudflare` · `GitHub` · `SaaS Architecture` · `RLS` · `AI/Automation` · `Excel`
-
-## Current direction
-
-I’m actively developing my product management and AI product skills and looking for opportunities where I can combine customer understanding, product thinking, technical curiosity and hands-on execution.
-
----
-
-**Rahul Kumar**  
-Jamshedpur, Jharkhand, India
+## Important implementation notes
+- The contact form opens a prefilled email draft. It does not claim to store enquiries.
+- Product cards distinguish concepts/in-development products from publicly launched products.
+- No paid APIs, recurring subscriptions, authentication or database are required for V1.
+- Do not publish unverified client logos, testimonials, performance claims or service prices.
