@@ -584,3 +584,163 @@
   .hero-content{width:48%}
   .hero-heading{font-size:clamp(40px,5vw,56px)}
 }
+
+
+/* =========================================================
+   ATELIER OG — GRAPHITE & SILVER GLOBAL BRAND THEME
+   Replaces the former black-and-gold / ivory palette.
+   ========================================================= */
+:root{
+  --black:#080a0d;
+  --white:#eef1f4;
+  --gold:#c7cdd4;
+  --gold2:#f1f3f5;
+  --line:#303740;
+  --paper:#11161c;
+  --ink:#edf0f3;
+}
+html,body{background:#080a0d;color:#edf0f3}
+body{color:#e8ebef}
+.site-header,
+.site-header.hero-header{
+  background:rgba(8,10,13,.94);
+  border-color:#303740;
+}
+.site-header.hero-header{
+  background:linear-gradient(180deg,rgba(5,7,10,.82),rgba(5,7,10,.10));
+}
+.nav a,.hero-header .nav a{color:#d8dde3}
+.nav a:hover,.hero-header .nav a:hover{color:#fff}
+.menu-toggle span{background:#e8edf2}
+.eyebrow,.eyebrow.dark,.coming-label,
+.service-list summary b,.service-list summary i,
+.builder-label,.email,footer strong span{
+  color:#c7cdd4!important;
+}
+h1 span,h2 span,.hero-heading span,.hero-tagline span{color:#c7cdd4}
+.hero{background-color:#080a0d}
+.hero:before{
+  background:linear-gradient(90deg,rgba(5,7,10,.82) 0%,rgba(5,7,10,.62) 34%,rgba(5,7,10,.14) 68%,rgba(5,7,10,.04) 100%),linear-gradient(0deg,rgba(5,7,10,.28),transparent 38%);
+}
+.hero .button-light{background:#e8ebef;color:#101419;border-color:#e8ebef}
+.hero .button-light:hover{background:#fff;border-color:#fff}
+.hero .button-outline{border-color:#aeb6bf;color:#f1f3f5;background:rgba(8,10,13,.22)}
+.hero .button-outline:hover{background:#e8ebef;color:#101419;border-color:#e8ebef}
+.hero-lines{background:none}
+.orbit{border-color:rgba(199,205,212,.2)}
+.scroll-prompt span{background:#c7cdd4}
+.services-section,.about-section{
+  background:#11161c!important;
+  color:#edf0f3!important;
+}
+.section-heading h2,.section-heading h3,
+.about-inner h2,.about-inner h3,
+.contact-section h2,.contact-section h3{color:#f0f2f5}
+.section-intro,.about-inner>p:last-child,.contact-copy{color:#aeb6bf!important}
+.service-list{border-color:#343c45}
+.service-list details{border-color:#343c45}
+.service-list summary{color:#e7ebef}
+.service-list summary em{color:#9ba5af}
+.service-list summary b,.service-list summary i{color:#c7cdd4}
+.service-content,.item-body{color:#b9c1ca}
+.service-content p,.item-body>p{color:#b9c1ca}
+.service-tags span,.item-pricing span,.item-pricing label{
+  background:#171e26!important;
+  border-color:#3a434d!important;
+  color:#d3d9df!important;
+}
+.service-item{
+  background:#151b22!important;
+  border-color:#343d47!important;
+  color:#edf0f3;
+  box-shadow:none;
+}
+.service-item summary{color:#edf0f3}
+.service-item summary small{color:#c7cdd4!important}
+.service-item summary i{color:#c7cdd4!important}
+.service-item:hover{border-color:#7c8793}
+.service-item .item-body ul li strong{color:#f0f2f5}
+.item-body ul{color:#c3cad2}
+.item-pricing .price-base,.item-pricing .price-note{color:#c7cdd4}
+.add-service{
+  background:#d9dee4!important;
+  color:#101419!important;
+  border-color:#d9dee4!important;
+}
+.add-service:hover{background:#fff!important;border-color:#fff!important}
+.delivery-time{
+  background:#1b222a!important;
+  color:#c3cad2!important;
+  border-left-color:#c7cdd4!important;
+}
+.delivery-time span,.delivery-time strong{color:#d8dde3!important}
+.delivery-note{color:#9da7b1}
+.quote-builder{
+  background:#0d1116!important;
+  color:#edf0f3!important;
+  border-color:#3a434d!important;
+  box-shadow:0 14px 38px rgba(0,0,0,.28);
+}
+.quote-builder h3{color:#f0f2f5}
+.builder-note,.builder-disclaimer{color:#9fa9b3}
+.quote-items,.quote-line{border-color:#303943}
+.empty-quote{color:#8f9aa5}
+.quote-controls button{background:#171e26;border-color:#59636e;color:#edf0f3}
+.quote-controls b,.quote-total strong{color:#d5dbe1!important}
+.quote-controls .remove-item{color:#aab3bc}
+.quote-modal{color:#edf0f3}
+.quote-overlay{background:rgba(0,0,0,.82)}
+.quote-dialog{
+  background:#121820!important;
+  color:#edf0f3!important;
+  border:1px solid #3a434d;
+}
+.quote-dialog h2{color:#f0f2f5}
+.quote-dialog h2 span{color:#c7cdd4!important}
+.quote-close{color:#c1c9d1}
+.selected-package{
+  background:#1a222b!important;
+  border-color:#3c4651!important;
+  color:#edf0f3;
+}
+.selected-package .modal-items{color:#b9c2cb}
+.selected-package .modal-total{color:#d3d9df!important}
+.quote-dialog form label{color:#cbd2d9}
+.quote-dialog form input,.quote-dialog form textarea{
+  background:#0b1016!important;
+  color:#edf0f3!important;
+  border-color:#414c57!important;
+}
+.quote-dialog form input:focus,.quote-dialog form textarea:focus{border-color:#c7cdd4}
+.quote-submit{background:#e1e5e9!important;color:#11161c!important}
+.form-status.success{color:#a9c5ae}
+.form-status.error{color:#e39b9b}
+.work-section{background:#080a0d!important;color:#edf0f3}
+.work-card{
+  background:linear-gradient(145deg,#171e26,#252d36)!important;
+  border-color:#343e49!important;
+  color:#e2e7ec;
+}
+.work-card:nth-child(2){background:linear-gradient(145deg,#111820,#252d36)!important}
+.work-card:nth-child(3){background:linear-gradient(145deg,#202830,#10161d)!important}
+.work-card:nth-child(4){background:linear-gradient(145deg,#171e26,#2a323b)!important}
+.work-note{color:#9ca6b0}
+.contact-box{
+  background:#121820!important;
+  border-color:#3a434d!important;
+}
+.contact-label{color:#aab3bc}
+.email{color:#d3d9df!important}
+footer{
+  background:#080a0d;
+  border-color:#303740;
+  color:#9ca6b0;
+}
+footer strong{color:#edf0f3}
+footer strong span{color:#c7cdd4!important}
+@media(max-width:760px){
+ .hero:before{
+   background:linear-gradient(180deg,rgba(5,7,10,.98) 0%,rgba(5,7,10,.94) 38%,rgba(5,7,10,.72) 58%,rgba(5,7,10,.2) 100%);
+ }
+ .hero-header .nav{background:rgba(8,10,13,.98);border-color:#303740}
+}
