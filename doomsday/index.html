@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07100d"><meta property="og:title" content="DOOMSDAY IS COMING"><meta property="og:description" content="The final countdown to Avengers: Doomsday. 17 December 2026 · 5:20 PM IST.">
+<title>DOOMSDAY COUNTDOWN</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% 35%,#183b2b 0,#0b1b14 38%,#030705 78%);color:#f3f4e9;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;display:grid;place-items:center;padding:24px;overflow:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,transparent 0 80px,#a5c6a008 81px 82px);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+main{width:min(900px,100%);text-align:center;position:relative;padding:clamp(28px,6vw,64px) 18px;border:1px solid #9db79a55;background:linear-gradient(145deg,#10251cdd,#050b08ee);box-shadow:0 0 90px #5d9b5830,inset 0 0 50px #9bbf8a0b;border-radius:22px}
+.kicker{letter-spacing:.38em;color:#b5c99c;font-size:11px;font-weight:800}.doom{font-family:Georgia,serif;font-size:clamp(42px,10vw,100px);line-height:.95;letter-spacing:.04em;margin:22px 0 10px;text-shadow:0 0 30px #a5d18b66}.subtitle{letter-spacing:.24em;color:#b4c7b0;font-size:clamp(10px,2vw,14px);font-weight:700}
+.rule{height:1px;width:min(440px,75%);margin:30px auto;background:linear-gradient(90deg,transparent,#9ab68d,transparent)}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,2vw,20px);max-width:700px;margin:0 auto}.unit{padding:18px 6px;border:1px solid #9ab68d40;background:#07120d;border-radius:12px}.num{font-variant-numeric:tabular-nums;font-size:clamp(34px,8vw,72px);font-weight:800;line-height:1;color:#e4eddb}.label{font-size:10px;letter-spacing:.2em;color:#9fb39a;margin-top:10px}
+.target{margin-top:30px;color:#d4dfc9;font-size:13px;letter-spacing:.12em}.status{min-height:24px;margin-top:14px;color:#a8c39d;font-size:13px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}button{border:1px solid #9dbb8e;background:#9dbb8e;color:#08110b;border-radius:999px;padding:12px 22px;font-weight:800;letter-spacing:.08em;cursor:pointer}button.secondary{background:transparent;color:#d8e5d2}
+.footer{margin-top:34px;font-size:10px;letter-spacing:.18em;color:#71856f}
+@media(max-width:430px){.unit{padding:14px 2px}.label{font-size:8px;letter-spacing:.1em}.timer{gap:6px}}
+</style></head>
+<body><main>
+<div class="kicker">MARVEL STUDIOS · THE COUNTDOWN BEGINS</div>
+<h1 class="doom">DOOMSDAY</h1><div class="subtitle">THE DOCTOR WILL SEE YOU NOW</div>
+<div class="rule"></div>
+<div class="timer" aria-live="off">
+<div class="unit"><div class="num" id="days">--</div><div class="label">DAYS</div></div>
+<div class="unit"><div class="num" id="hours">--</div><div class="label">HOURS</div></div>
+<div class="unit"><div class="num" id="minutes">--</div><div class="label">MINUTES</div></div>
+<div class="unit"><div class="num" id="seconds">--</div><div class="label">SECONDS</div></div>
+</div>
+<div class="target">17 DECEMBER 2026 · 5:20 PM · INDIA (IST)</div>
+<div class="status" id="status">TIME IS RUNNING OUT.</div>
+<div class="actions"><button id="share">SHARE COUNTDOWN</button><button class="secondary" id="copy">COPY LINK</button></div>
+<div class="footer">WHEN DOOM ARRIVES, NOTHING WILL BE THE SAME.</div>
+</main>
+<script>
+const target = new Date('2026-12-17T17:20:00+05:30').getTime();
+const $ = id => document.getElementById(id);
+function tick(){let diff=target-Date.now();if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>$(id).textContent='00');$('status').textContent='DOOMSDAY HAS ARRIVED.';return}
+const d=Math.floor(diff/86400000);diff%=86400000;const h=Math.floor(diff/3600000);diff%=3600000;const m=Math.floor(diff/60000);const s=Math.floor(diff/1000)%60;
+$('days').textContent=String(d).padStart(2,'0');$('hours').textContent=String(h).padStart(2,'0');$('minutes').textContent=String(m).padStart(2,'0');$('seconds').textContent=String(s).padStart(2,'0');}
+tick();setInterval(tick,1000);
+$('share').addEventListener('click',async()=>{const data={title:'DOOMSDAY COUNTDOWN',text:'The countdown to Avengers: Doomsday is on. Doctor Doom is coming.',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{await navigator.clipboard.writeText(location.href);$('status').textContent='LINK COPIED — SHARE IT WITH YOUR FRIENDS.'}});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('status').textContent='LINK COPIED — SHARE IT WITH YOUR FRIENDS.'}catch(e){$('status').textContent='COPY THIS PAGE URL FROM YOUR BROWSER.'}});
+</script></body></html>
